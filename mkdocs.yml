@@ -11,14 +11,8 @@ theme:
     - content.code.copy
     - search.highlight
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: red
-      toggle: {icon: material/weather-night, name: Modo oscuro}
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: red
-      toggle: {icon: material/weather-sunny, name: Modo claro}
+    scheme: default
+    primary: red
 markdown_extensions:
   - admonition
   - attr_list
