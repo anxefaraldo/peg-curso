@@ -36,6 +36,7 @@ nav:
   - Expansiones:
       - "S2 · Teoría musical, procesado simbólico y MIDI": expansiones/s2.md
       - "S3 · Manipulación de sonido grabado": expansiones/s3.md
+      - "S4 · Delay, filtrado y efectos temporales": expansiones/s4.md
   - Recursos: recursos.md
   - Sonidos de trabajo: sonidos.md
 extra_css:
