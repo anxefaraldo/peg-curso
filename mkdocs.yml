@@ -28,11 +28,13 @@ nav:
       - "S2 · Teoría musical, procesado simbólico y MIDI": sesiones/s2.md
       - "S3 · Manipulación de sonido grabado": sesiones/s3.md
       - "S4 · Delay, filtrado y efectos temporales": sesiones/s4.md
+      - "S5 · Distorsión y síntesis por modulación": sesiones/s5.md
   - Encargos:
       - "E1 · Pieza de una voz": encargos/e1.md
       - "E2 · Canon de velocidades": encargos/e2.md
       - "E3 · Sampler": encargos/e3.md
       - "E4 · Delay en movimiento": encargos/e4.md
+      - "E5 · Voz no lineal": encargos/e5.md
   - Expansiones:
       - "S2 · Teoría musical, procesado simbólico y MIDI": expansiones/s2.md
       - "S3 · Manipulación de sonido grabado": expansiones/s3.md
