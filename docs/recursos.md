@@ -28,7 +28,7 @@ plugdata trae dos fuentes de aprendizaje independientes, sin instalar nada más 
 | [S3](sesiones/s3.md) · Sonido grabado | `3.audio.examples` B01–B04, B07–B12, B15–B16, C05 | *Sampling(buffer)* · *Fade.in.out* · *SampleRate* |
 | [S4](sesiones/s4.md) · Delay y filtros | `3.audio.examples` G01–G03, G05–G09, H01–H05, H15 | *Delay(Ring-Buffer)* · *Filters.types* · *Reverberation* · *Karplus-Strong* |
 | [S5](sesiones/s5.md) · Distorsión y modulación | `3.audio.examples` E01–E02, E05–E06, E08–E10, C02, F04 | *Modulation.Synthesis* · *Waveshaping* · *Dynamics* · *Band.Limited* |
-| S6 · Aditiva | `2.control.examples` 12–14 · `3.audio.examples` A07–A08, D07–D09, D13 | *Additive.Synthesis* · *Wavetable* · *Beatings* · *Subpatch-Abstraction* |
+| [S6](sesiones/s6.md) · Aditiva | `2.control.examples` 12–14 · `3.audio.examples` A07–A08, D07–D09, D13 | *Additive.Synthesis* · *Wavetable* · *Beatings* · *Subpatch-Abstraction* |
 
 
 ## Bibliografía
